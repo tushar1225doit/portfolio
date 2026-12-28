@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Data & machine learning",
+    "items": [
+      "Python",
+      "pandas",
+      "NumPy",
+      "scikit-learn",
+      "PyTorch",
+      "statistical analysis"
+    ]
+  },
+  {
+    "title": "Research & analytics",
+    "items": [
+      "Jupyter",
+      "spaCy",
+      "KNIME",
+      "experimental design",
+      "reproducibility",
+      "data visualization"
+    ]
+  },
+  {
+    "title": "Engineering & cloud",
+    "items": [
+      "Git",
+      "Microsoft Azure",
+      "Streamlit",
+      "Python SDKs",
+      "automation",
+      "IT support",
+      "AZ-900"
+    ]
+  }
+]

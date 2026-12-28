@@ -1,0 +1,24 @@
+{
+  "title": "Tushar Galhotra | Applied Data Science & AI",
+  "description": "Applied data science, machine learning, research and engineering portfolio.",
+  "sections": [
+    {
+      "id": "research",
+      "label": "Research",
+      "heading": "Research & publications",
+      "intro": "Submitted research, independent research-style studies, and ongoing interests. Publication status is identified for each."
+    },
+    {
+      "id": "engineering",
+      "label": "Applied work",
+      "heading": "Engineering projects",
+      "intro": "Software, practical cloud environments and automation projects with accessible code repositories."
+    },
+    {
+      "id": "coursework",
+      "label": "Malmö University",
+      "heading": "Academic coursework",
+      "intro": "Selected university assignments, original workflow visualizations and technical reports."
+    }
+  ]
+}

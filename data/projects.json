@@ -1,0 +1,282 @@
+[
+  {
+    "id": "language",
+    "title": "AI & linguistic heterogeneity",
+    "type": "Collaborative NLP research",
+    "summary": "Investigating how AI-assisted rewriting affects the diversity and characteristics of human-written language.",
+    "tags": [
+      "NLP",
+      "Python",
+      "spaCy",
+      "Statistical analysis"
+    ],
+    "status": "Manuscript submitted",
+    "question": "How does AI-assisted rewriting change linguistic diversity?",
+    "method": "The study uses computational linguistic features and paired comparisons between original and rewritten texts. Research collaboration involves Malmö University, Leiden University and IIT (BHU) Varanasi.",
+    "outcome": "Manuscript submitted, as recorded in my current CV. Findings, manuscript, data and private code are not publicly linked while release approval is pending.",
+    "highlight": "International collaboration · Malmö, Leiden and IIT (BHU)",
+    "section": "research",
+    "visual": {
+      "kind": "atlas",
+      "index": 1
+    },
+    "links": [],
+    "downloads": []
+  },
+  {
+    "id": "turnout",
+    "title": "Forecasting Swedish voter turnout",
+    "type": "Independent research project",
+    "summary": "Compared statistical and machine-learning forecasts across 290 municipalities, with a genuine prospective 2026 evaluation.",
+    "highlight": "2026 baseline MAE: 0.714 pp — lower than all three learned models.",
+    "tags": [
+      "Python",
+      "scikit-learn",
+      "Statistics",
+      "Temporal validation"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/tushar1225doit/swedish-voter-turnout-forecast",
+        "kind": "external"
+      }
+    ],
+    "method": "Prepared historical election and socioeconomic data, trained linear and tree-based regression models, and validated them on later elections. The 2026 forecasts were frozen before the election and evaluated against final official results without retraining.",
+    "question": "Can socioeconomic and demographic predictors improve forecasts beyond the previous election’s turnout?",
+    "outcome": "The historical-turnout baseline had the lowest municipality-level mean absolute error in 2026 (0.714 percentage points). More complex models did not consistently generalize across election periods.",
+    "limitations": "Only a small number of independent election periods were available; municipality-level associations are not causal or individual-level conclusions.",
+    "status": "Public source code and data",
+    "section": "research",
+    "visual": {
+      "kind": "atlas",
+      "index": 0
+    },
+    "downloads": [
+      {
+        "label": "Technical brief (PDF)",
+        "path": "assets/Swedish_Voter_Turnout_Technical_Brief.pdf"
+      }
+    ],
+    "dashboard": "election"
+  },
+  {
+    "id": "fl",
+    "title": "Federated learning & explainable AI",
+    "type": "Current research interests",
+    "status": "Ongoing research participation",
+    "summary": "Exploring privacy-preserving federated learning, reliability and explainable machine learning in collaborative research.",
+    "tags": [
+      "Federated learning",
+      "XAI",
+      "Robustness"
+    ],
+    "question": "How can distributed learning be useful, reliable and interpretable without centralizing sensitive data?",
+    "method": "Current research participation at Malmö University; exploring robustness, explainability and federated learning methods.",
+    "outcome": "Ongoing exploration. No completed experiment, publication or benchmark is claimed here.",
+    "section": "research",
+    "visual": {
+      "kind": "atlas",
+      "index": 5
+    },
+    "links": [],
+    "downloads": []
+  },
+  {
+    "id": "jobmatch",
+    "title": "JobMatch AI Sweden",
+    "type": "AI application · prototype",
+    "summary": "A job-search assistant integrating Swedish job listings, CV-to-job comparison, AI analysis and application tracking.",
+    "highlight": "Job search, CV matching, skill gaps and application tracking in one workflow.",
+    "tags": [
+      "Python",
+      "Streamlit",
+      "SQLite",
+      "Gemini API",
+      "JobTech API"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/tushar1225doit/jobmatch-ai-sweden",
+        "kind": "external"
+      }
+    ],
+    "question": "How can a job seeker organize opportunities and identify skill gaps with one tool?",
+    "method": "Integrated JobTech listings, persistent storage in SQLite, keyword-based CV matching and Gemini-powered analysis in a Streamlit interface.",
+    "outcome": "The prototype supports searching, saving, comparing and tracking opportunities. The match score is a keyword-based heuristic, not a validated employer ATS score.",
+    "section": "engineering",
+    "visual": {
+      "kind": "atlas",
+      "index": 2
+    },
+    "downloads": []
+  },
+  {
+    "id": "azure",
+    "title": "Azure Python automation",
+    "type": "Cloud engineering · practice",
+    "summary": "Automating cloud administration tasks with Azure SDKs, identity authentication and programmatic resource management.",
+    "tags": [
+      "Python",
+      "Azure SDK",
+      "Azure Identity",
+      "ARM"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/tushar1225doit/azure-python-automation",
+        "kind": "external"
+      }
+    ],
+    "question": "Can routine Azure administration tasks be scripted and repeated reliably?",
+    "method": "Use Azure Identity credentials and Azure Resource Manager libraries to authenticate and create resource groups programmatically.",
+    "outcome": "A hands-on repository demonstrating introductory cloud automation workflows.",
+    "section": "engineering",
+    "visual": {
+      "kind": "atlas",
+      "index": 5
+    },
+    "downloads": []
+  },
+  {
+    "id": "nordic",
+    "title": "NordicTech cloud environment",
+    "type": "Cloud & IT · simulation",
+    "summary": "A fictional organization used to practice cloud administration, identity, security and access control.",
+    "tags": [
+      "Azure",
+      "Microsoft 365",
+      "IAM",
+      "RBAC"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/tushar1225doit/NordicTech_Cloud_Environment",
+        "kind": "external"
+      }
+    ],
+    "question": "How can a small organization structure access and account administration?",
+    "method": "Model departmental requirements, account naming, groups, least-privilege access and security policies in a simulated environment.",
+    "outcome": "A practice environment documenting a fictional organization, not a production deployment.",
+    "section": "engineering",
+    "visual": {
+      "kind": "atlas",
+      "index": 6
+    },
+    "downloads": []
+  },
+  {
+    "id": "bgp",
+    "title": "Internet resilience: BGP routing anomalies",
+    "type": "Malmö University · Data and Society",
+    "summary": "A real KNIME analysis of 113 matched routing incidents, comparing announcement and withdrawal changes and monitoring thresholds.",
+    "tags": [
+      "Python",
+      "Network analysis",
+      "Statistics",
+      "Visualization"
+    ],
+    "status": "Coursework · co-authored with Sailesh Basnet",
+    "question": "How consistently do BGP announcements, withdrawals and duplicate announcements increase during known routing anomalies, and how does threshold choice affect historical incident coverage?",
+    "method": "Used UAM-BGP-120 and matched normal/abnormal three-hour periods. A KNIME workflow imported and filtered data, standardized incident IDs, grouped observations, matched periods, calculated percentage changes, tested proportions and compared threshold coverage.",
+    "outcome": "At least one of the three features increased in 84.96% of the 113 matched incidents. At a 20% threshold, the combined rule covered 70 of 113 incidents (61.95%), compared with 57 of 113 (50.44%) for announcements or withdrawals.",
+    "limitations": "This measures retrospective coverage of known incidents, not real-time detection accuracy or false-alert rates. One collector and incomplete matched incidents limit generalizability. The project is coursework, not a peer-reviewed publication.",
+    "highlight": "113 matched incidents · 84.96% historical coverage for any increase",
+    "section": "coursework",
+    "visual": {
+      "kind": "image",
+      "src": "assets/bgp-workflow.svg",
+      "alt": "Original exported KNIME workflow with the connected analysis nodes",
+      "fit": "contain"
+    },
+    "links": [],
+    "downloads": [
+      {
+        "label": "Technical report (PDF)",
+        "path": "assets/BGP_Assignment_2_Technical_Report.pdf"
+      }
+    ],
+    "workflow": {
+      "title": "Actual KNIME workflow",
+      "image": "assets/bgp-workflow.svg",
+      "alt": "Original KNIME workflow export showing node connections from reading and cleaning through aggregation, statistical comparisons and threshold rules",
+      "caption": "Original export from the uploaded KNIME workflow, not a generated screenshot. Co-authors: Sailesh Basnet and Tushar Galhotra.",
+      "note": "The raw workflow archive contains cached data and local settings, so it is not publicly downloadable.",
+      "stages": [
+        {
+          "title": "Data preparation",
+          "description": "CSV Reader, Column Filter, Duplicate Row Filter"
+        },
+        {
+          "title": "Incident aggregation",
+          "description": "String Manipulation, GroupBy, Row Splitter, Joiner"
+        },
+        {
+          "title": "Feature changes",
+          "description": "Math Formula, Rule Engine, distribution analysis"
+        },
+        {
+          "title": "Evaluation",
+          "description": "Proportion tests, grouped summaries, monitoring thresholds"
+        }
+      ]
+    }
+  },
+  {
+    "id": "genai",
+    "title": "GenAI in visual art: creativity & data rights",
+    "type": "Malmö University · Data and Society",
+    "status": "Coursework · co-authored with Sailesh Basnet",
+    "summary": "A literature-based critical reflection on text-to-image AI, ownership, privacy, informed consent and the changing role of human artists.",
+    "tags": [
+      "Generative AI",
+      "Responsible AI",
+      "Data ethics",
+      "Literature review"
+    ],
+    "question": "How does the increasing use of generative AI in visual art raise concerns about data ownership, personal privacy and ethical standards throughout the data lifecycle?",
+    "method": "Reviewed selected literature and European regulatory frameworks, considering the creative workflow, training-data provenance, informed consent, data protection, fairness and accountability.",
+    "outcome": "The report argues that meaningful consent, licensed datasets, privacy-preserving training, fairness audits and transparency are important considerations.",
+    "limitations": "A critical literature reflection, not an original empirical study or peer-reviewed publication. The downloadable portfolio copy removes personal email addresses while retaining author attribution.",
+    "section": "coursework",
+    "visual": {
+      "kind": "report",
+      "title": "GenAI in Visual Art",
+      "subtitle": "Creativity, Data Rights, and the Changing Role of Human Artists"
+    },
+    "links": [],
+    "downloads": [
+      {
+        "label": "Report (PDF)",
+        "path": "assets/GenAI_Visual_Art_Tushar_Sailesh_Assignment1_public.pdf"
+      }
+    ],
+    "reportNote": "Co-authored with Sailesh Basnet. Personal email addresses were removed from the portfolio copy. This is a coursework literature review, not a peer-reviewed publication."
+  },
+  {
+    "id": "har",
+    "title": "Human activity recognition",
+    "type": "Malmö University · Neural Networks",
+    "summary": "Comparing neural models for activity recognition using wearable-sensor time series, including a modality-dropout experiment.",
+    "tags": [
+      "PyTorch",
+      "1D CNN",
+      "MLP",
+      "Robustness"
+    ],
+    "status": "Coursework",
+    "question": "How do model architectures and modality dropout affect recognition from sensor inputs?",
+    "method": "Compare a multilayer perceptron and one-dimensional convolutional network on the UCI HAR dataset; explore modality dropout as a robustness intervention.",
+    "outcome": "Comparison in progress. Final evaluated metrics and notebooks can be added after completion and review.",
+    "section": "coursework",
+    "visual": {
+      "kind": "atlas",
+      "index": 4
+    },
+    "links": [],
+    "downloads": []
+  }
+]

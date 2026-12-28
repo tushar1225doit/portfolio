@@ -1,0 +1,48 @@
+{
+  "name": "Tushar Galhotra",
+  "initials": "TG",
+  "firstName": "Tushar",
+  "lastName": "Galhotra",
+  "location": "Lund, Sweden",
+  "headline": "Applied data science · Machine learning · Research",
+  "eyebrow": "MSc Applied Data Science · Malmö University",
+  "intro": "I enjoy turning a challenging question into a reproducible experiment. After seven years in public-sector IT, I am applying data science and machine learning to problems in language, society and technology.",
+  "portrait": "assets/profile.webp",
+  "portraitAlt": "Portrait of Tushar Galhotra",
+  "panelTitle": "From public-sector IT to applied AI.",
+  "panelText": "Curious about how reliable machine learning can solve real-world problems.",
+  "focus": [
+    "Data science and reproducible evaluation",
+    "NLP, AI robustness and explainability",
+    "Practical engineering and automation"
+  ],
+  "metrics": [
+    {
+      "value": "7 years",
+      "label": "Public-sector IT experience"
+    },
+    {
+      "value": "MSc in progress",
+      "label": "Computer Science: Applied Data Science"
+    },
+    {
+      "value": "Research collaboration",
+      "label": "Malmö · Leiden · IIT (BHU)"
+    }
+  ],
+  "aboutHeading": "Curiosity drives my work.",
+  "about": [
+    "My journey started in India, working for seven years in public-sector IT and supporting digital services used by citizens. Solving real problems taught me how to think systematically, understand what people need and find practical solutions.",
+    "Now based in Lund, I am pursuing a master’s in Computer Science: Applied Data Science at Malmö University. I am particularly interested in building reliable machine learning systems, explainable AI and federated learning. My NLP research collaboration brings different perspectives to the study of AI and language."
+  ],
+  "hobbyIntro": "When I’m away from code and research, I enjoy playing badminton and volleyball, and cooking. Sport gives me a chance to stay active and connect with others; cooking is my way of experimenting with something different from data.",
+  "contact": "I’m interested in data science, ML engineering and AI research opportunities.",
+  "github": "https://github.com/tushar1225doit",
+  "linkedin": "https://www.linkedin.com/in/tushargalhotra/",
+  "cv": {
+    "enabled": false,
+    "label": "Download CV (PDF)",
+    "path": "assets/Tushar_Galhotra_Public_CV.pdf",
+    "note": "CV available on request until the approved public PDF is provided."
+  }
+}
