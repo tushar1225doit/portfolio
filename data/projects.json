@@ -83,6 +83,36 @@
     "downloads": []
   },
   {
+    "id": "har",
+    "title": "Human activity recognition",
+    "type": "Applied machine learning · interactive demo",
+    "summary": "Human activity recognition from wearable-sensor time series using neural networks, with an interactive MotionLab Streamlit demo and a modality-dropout experiment.",
+    "tags": [
+      "PyTorch",
+      "1D CNN",
+      "MLP",
+      "Robustness",
+      "Streamlit"
+    ],
+    "status": "Developed from Malmö University coursework",
+    "question": "How do model architectures and modality dropout affect recognition from sensor inputs?",
+    "method": "Compare a multilayer perceptron and one-dimensional convolutional network on the UCI HAR dataset; explore modality dropout as a robustness intervention.",
+    "outcome": "The project extends the original neural network coursework into an interactive Streamlit application, MotionLab HAR.",
+    "section": "engineering",
+    "visual": {
+      "kind": "atlas",
+      "index": 4
+    },
+    "links": [
+      {
+        "label": "Live demo · MotionLab HAR",
+        "url": "https://motionlab-har.streamlit.app/",
+        "kind": "external"
+      }
+    ],
+    "downloads": []
+  },
+  {
     "id": "jobmatch",
     "title": "JobMatch AI Sweden",
     "type": "AI application · prototype",
@@ -255,28 +285,5 @@
       }
     ],
     "reportNote": "Co-authored with Sailesh Basnet. Personal email addresses were removed from the portfolio copy. This is a coursework literature review, not a peer-reviewed publication."
-  },
-  {
-    "id": "har",
-    "title": "Human activity recognition",
-    "type": "Malmö University · Neural Networks",
-    "summary": "Comparing neural models for activity recognition using wearable-sensor time series, including a modality-dropout experiment.",
-    "tags": [
-      "PyTorch",
-      "1D CNN",
-      "MLP",
-      "Robustness"
-    ],
-    "status": "Coursework",
-    "question": "How do model architectures and modality dropout affect recognition from sensor inputs?",
-    "method": "Compare a multilayer perceptron and one-dimensional convolutional network on the UCI HAR dataset; explore modality dropout as a robustness intervention.",
-    "outcome": "Comparison in progress. Final evaluated metrics and notebooks can be added after completion and review.",
-    "section": "coursework",
-    "visual": {
-      "kind": "atlas",
-      "index": 4
-    },
-    "links": [],
-    "downloads": []
   }
 ]
